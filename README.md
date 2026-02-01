@@ -21,3 +21,7 @@ CIFAR-100 contains 60,000 32x32 color images across 100 classes:
 - **Epochs:** 30
 
 ## Requirements
+tensorflow matplotlib numpy
+
+## Sample Predictions
+The notebook includes visualization of sample predictions with original vs predicted labels.
